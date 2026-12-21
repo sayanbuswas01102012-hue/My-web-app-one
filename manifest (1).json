@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "My note",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "My note",
+  "start_url": "/",
+  "theme_color": "#1e3a8a",
+  "description": "'A simple and secure app for taking and organizing your notes"
+}
